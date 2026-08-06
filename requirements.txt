@@ -1,0 +1,3 @@
+# sd-forge-free-vram
+# Uses ONLY Forge's bundled stack (gradio + modules.scripts + backend.memory_management).
+# No third-party packages — intentionally empty so it never fights Forge's deps.
